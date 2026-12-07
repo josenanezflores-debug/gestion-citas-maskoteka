@@ -10,7 +10,7 @@ Android (Jetpack Compose) → Amazon API Gateway → AWS Lambda → Amazon Dynam
 
 ```text
 Maskoteka_Backend/
-├── README.md
+├── README.txt
 └── lambdas/
     ├── usuarios/
     ├── mascotas/
