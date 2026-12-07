@@ -1,0 +1,29 @@
+# Manifiesto de separación
+
+Los 23 bloques se extrajeron en el mismo orden en que aparecen en el archivo fuente.
+
+| Bloque | Archivo |
+|---:|---|
+| 1 | `lambdas/pagos/funPagoRegistrar.py` |
+| 2 | `lambdas/citas/funCitaCancelar.py` |
+| 3 | `lambdas/mascotas/funMascotaRegistrar.py` |
+| 4 | `lambdas/servicios/funServicioObtener.py` |
+| 5 | `lambdas/mascotas/funMascotaEliminar.py` |
+| 6 | `lambdas/citas/funCitaRegistrar.py` |
+| 7 | `lambdas/citas/funCitaListar.py` |
+| 8 | `lambdas/citas/funCitaObtener.py` |
+| 9 | `lambdas/pagos/funPagoObtener.py` |
+| 10 | `lambdas/usuarios/funUsuarioObtener.py` |
+| 11 | `lambdas/usuarios/funUsuarioLogin.py` |
+| 12 | `lambdas/disponibilidad/funDisponibilidadObtener.py` |
+| 13 | `lambdas/usuarios/funUsuarioActualizar.py` |
+| 14 | `lambdas/mascotas/funMascotaObtener.py` |
+| 15 | `lambdas/pagos/funPagoListar.py` |
+| 16 | `lambdas/usuarios/funUsuarioRegistrar.py` |
+| 17 | `lambdas/usuarios/funUsuarioListar.py` |
+| 18 | `lambdas/servicios/funServicioListar.py` |
+| 19 | `lambdas/disponibilidad/funDisponibilidadListar.py` |
+| 20 | `lambdas/citas/funCitaReprogramar.py` |
+| 21 | `lambdas/usuarios/funUsuarioEliminar.py` |
+| 22 | `lambdas/mascotas/funMascotaActualizar.py` |
+| 23 | `lambdas/mascotas/funMascotaListar.py` |
