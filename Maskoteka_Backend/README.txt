@@ -8,7 +8,7 @@ Android (Jetpack Compose) → Amazon API Gateway → AWS Lambda → Amazon Dynam
 
 ## Estructura
 
-```text
+``text
 Maskoteka_Backend/
 ├── README.txt
 └── lambdas/
