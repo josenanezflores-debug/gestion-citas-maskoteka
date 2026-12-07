@@ -80,17 +80,4 @@ Maskoteka_Backend/
 - `citas`
 - `pagos`
 
-## Configuración de despliegue
 
-Los archivos conservan el nombre de entrada `lambda_handler`. Al configurar cada función en AWS Lambda, verifica que el handler corresponda al nombre del archivo, por ejemplo:
-
-`funPagoRegistrar.lambda_handler`
-
-La integración con API Gateway (rutas, métodos HTTP, parámetros y permisos) debe documentarse a partir de la configuración real del API. No se inventan aquí rutas ni métodos que no aparecen confirmados en el código fuente.
-
-## Consideraciones
-
-- El código de las funciones se separó en archivos individuales sin modificar intencionalmente su lógica.
-- `boto3` está disponible en el entorno de ejecución de AWS Lambda para Python.
-- No incluir credenciales, claves de acceso, tokens ni contraseñas en el repositorio.
-- Antes de desplegar, probar cada función con su evento correspondiente y verificar permisos IAM y variables de entorno.
